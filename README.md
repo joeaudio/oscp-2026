@@ -14,8 +14,10 @@ course content or a replacement for PEN-200 labs.
 3. Work through the lesson matching the daily plan. Each lesson has a worked
    example, a task to attempt unaided, hints, and a check.
    [STATE.md](STATE.md) gives the first unaided exercise and current limits.
-4. Copy [oscp-work/host-template-dir/target.md](oscp-work/host-template-dir/target.md)
-   into ignored `oscp-work/targets/<lab>/target.md` for each authorized host.
+4. Read the [host workflow](oscp-notes/16-husky-workflow.md), then run
+   `bash oscp-scripts/new-target.sh LABEL` once for each authorized host.
+   Keep each host’s scans, commands, screenshots, loot and report notes in its
+   ignored `oscp-work/targets/LABEL/` folder.
 5. Draft a report with [lab-report/template.md](lab-report/template.md).
    Use [exam-report/template.md](exam-report/template.md) as a practice layout;
    recheck OffSec's live requirements before any real exam.

@@ -21,8 +21,9 @@ is the coverage reference, not a source of copied course text.
 | [13 Scanning](13-scanning.md) | Validation and scanner limits |
 | [14 Client/AV](14-client-av.md) | User action and defensive boundaries |
 | [15 Metasploit](15-metasploit.md) | Framework anatomy and exam restrictions |
+| [16 Host workflow](16-husky-workflow.md) | Ordered Linux/Windows steps, report layout and linked Husky scripts |
 
-Every lesson includes a worked example, an attempt before hints, and a check.
-The local lab exercises lessons 03–05. Real Windows and AD practice needs an
-authorized lab supplied by the learner; the synthetic fixtures are for
-offline interpretation only.
+The topic lessons include worked examples and checks; the host workflow is a
+field checklist. The local lab exercises lessons 03–05. Real Windows and AD
+practice needs an authorized lab supplied by the learner; the synthetic
+fixtures are for offline interpretation only.

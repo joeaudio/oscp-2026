@@ -1,0 +1,15 @@
+# Optional Kali packages for the linked Husky recon/local-enumeration scripts.
+# Review the simulated install before installing; seclists is very large.
+whatweb
+gobuster
+exploitdb
+dirb
+ffuf
+seclists
+net-tools
+nikto
+enum4linux-ng
+snmp
+snmpcheck
+ldap-utils
+netexec

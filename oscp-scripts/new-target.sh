@@ -12,6 +12,6 @@ if [[ -e "$target" ]]; then
   echo "Target folder already exists: $target" >&2
   exit 1
 fi
-mkdir -p "$target"
+mkdir -p "$target"/{scans,web,commands,screenshots,loot,report}
 cp "$repo/oscp-work/host-template-dir/target.md" "$target/target.md"
 echo "$target/target.md"

@@ -1,5 +1,10 @@
 # Target: <authorized lab label>
 
+Keep this host's files together: raw scans in `scans/`, web results in `web/`,
+command output in `commands/`, screenshots in `screenshots/`, authorized
+artifacts in `loot/`, and the draft finding in `report/`. The
+`oscp-scripts/new-target.sh` helper creates these folders.
+
 ## Scope and start
 
 - Authorized target and source: <record privately>
@@ -19,11 +24,21 @@
 | --- | --- | --- | --- |
 | | | | untested |
 
+## Timebox log
+
+| Started | Checkpoint | Evidence gained | Next action or reason parked |
+| --- | --- | --- | --- |
+| | | | |
+
 ## Action log
 
 | Time | Exact command/action | Result | Interpretation | Evidence path |
 | --- | --- | --- | --- | --- |
 | | | | | |
+
+For long output, save the full transcript in `commands/` and record the short
+relevant result plus its path here. Record failed checks to avoid repeating
+them without new evidence.
 
 ## Access and privilege path
 
@@ -38,3 +53,11 @@ passwords, flags, tokens, VPN addresses or sensitive screenshots into Git.
 3. Expected evidence:
 4. Restoration/cleanup:
 5. Remaining uncertainty:
+
+## Report closeout
+
+- [ ] Explain the evidence, exact commands and results in order.
+- [ ] Link screenshots beside the steps they prove.
+- [ ] Read proof from its original path in an interactive target shell.
+- [ ] Show proof contents and the target IP together in the required screenshot.
+- [ ] Submit proof through the control panel before the exam ends.
