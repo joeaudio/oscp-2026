@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#ffffff"/>
+  <text x="36" y="45" font-family="Noto Sans, sans-serif" font-size="24" font-weight="700" fill="#17324d">AD chain evidence map</text>
+  <text x="36" y="70" font-family="Noto Sans, sans-serif" font-size="14" fill="#52606d">Record the evidence that supports every host-to-host transition.</text>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#667085"/></marker></defs>
+  <g stroke="#667085" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M205 170 H245"/><path d="M415 170 H455"/><path d="M625 170 H665"/><path d="M835 170 H875"/><path d="M1045 170 H1080"/></g>
+  <g font-family="Noto Sans, sans-serif" text-anchor="middle">
+    <g><rect x="35" y="112" width="170" height="116" rx="14" fill="#eef2f6" stroke="#344054" stroke-width="3"/><text x="120" y="151" font-size="17" font-weight="700" fill="#101828">S · Supplied</text><text x="120" y="177" font-size="17" font-weight="700" fill="#101828">access</text><text x="120" y="204" font-size="13" fill="#344054">Record source</text></g>
+    <g><rect x="245" y="112" width="170" height="116" rx="14" fill="#d8f3f0" stroke="#087e8b" stroke-width="3"/><text x="330" y="151" font-size="17" font-weight="700" fill="#102a2a">R · Domain</text><text x="330" y="177" font-size="17" font-weight="700" fill="#102a2a">and hosts</text><text x="330" y="204" font-size="13" fill="#284b4b">Map in-scope systems</text></g>
+    <g><rect x="455" y="112" width="170" height="116" rx="14" fill="#e3effa" stroke="#2f6690" stroke-width="3"/><text x="540" y="151" font-size="17" font-weight="700" fill="#102a43">E · Host</text><text x="540" y="177" font-size="17" font-weight="700" fill="#102a43">evidence</text><text x="540" y="204" font-size="13" fill="#294e70">Record the lead</text></g>
+    <g><rect x="665" y="112" width="170" height="116" rx="14" fill="#fff1d6" stroke="#b26a00" stroke-width="3"/><text x="750" y="151" font-size="17" font-weight="700" fill="#402400">V · Validate</text><text x="750" y="177" font-size="17" font-weight="700" fill="#402400">transition</text><text x="750" y="204" font-size="13" fill="#68400a">Test one step</text></g>
+    <g><rect x="875" y="112" width="170" height="116" rx="14" fill="#f0e9fb" stroke="#6941a5" stroke-width="3"/><text x="960" y="151" font-size="17" font-weight="700" fill="#27144a">A · New host</text><text x="960" y="177" font-size="17" font-weight="700" fill="#27144a">and identity</text><text x="960" y="204" font-size="13" fill="#4e3d70">Re-enumerate</text></g>
+    <g><rect x="1080" y="112" width="90" height="116" rx="14" fill="#e4f3e9" stroke="#24734d" stroke-width="3"/><text x="1125" y="157" font-size="17" font-weight="700" fill="#123222">Q</text><text x="1125" y="186" font-size="14" font-weight="700" fill="#123222">Proof</text><text x="1125" y="207" font-size="12" fill="#23563d">report</text></g>
+  </g>
+</svg>

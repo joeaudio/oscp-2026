@@ -1,8 +1,14 @@
-# Keep all real targets, evidence, credentials, course files and binaries local.
-oscp-work/targets/
-oscp-work/evidence/
+# Private assessment and practice data. Templates and helpers live outside work/.
+/work/
 /private/
+/external/
 /downloads/
+/scan_results/
+
+# Local application credentials and generated reports/manuals.
+playbook/config.local.json
+playbook/output/
+playbook/tools/**/MANPAGE.local.txt
 *.ovpn
 *.kubeconfig
 *.pcap
@@ -17,6 +23,12 @@ oscp-work/evidence/
 *pull-secret*
 *auth.json
 *.pdf
+
+# Python and editor-local state.
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
+.obsidian/
+
+# Raw course transcripts stay local; distilled study summaries may be version-controlled.
+/docs/raw-transcript/

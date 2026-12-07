@@ -1,0 +1,83 @@
+# tool|command|package|tier
+nmap|nmap|nmap|core
+curl|curl|curl|core
+netcat-openbsd|nc|netcat-openbsd|core
+dig|dig|bind9-dnsutils|core
+smbclient|smbclient|smbclient|core
+python3|python3|python3|core
+terminal logger|script|util-linux|core
+gcc|gcc|gcc|optional
+gdb|gdb|gdb|optional
+Burp Community|burpsuite|burpsuite|optional
+Gobuster|gobuster|gobuster|optional
+ffuf|ffuf|ffuf|optional
+feroxbuster|feroxbuster|feroxbuster|optional
+DirBuster/Dirb|dirb|dirb|optional
+Nikto|nikto|nikto|optional
+WhatWeb|whatweb|whatweb|optional
+SearchSploit|searchsploit|exploitdb|optional
+enum4linux-ng|enum4linux-ng|enum4linux-ng|optional
+rpcclient|rpcclient|samba-common-bin|optional
+ldapsearch|ldapsearch|ldap-utils|optional
+snmpwalk|snmpwalk|snmp|optional
+NetExec|nxc|netexec|optional
+Impacket AS-REP|impacket-GetNPUsers|impacket-scripts|optional
+Impacket SPN|impacket-GetUserSPNs|impacket-scripts|optional
+Impacket WMIExec|impacket-wmiexec|impacket-scripts|optional
+Impacket PSExec|impacket-psexec|impacket-scripts|optional
+Impacket SMBExec|impacket-smbexec|impacket-scripts|optional
+Impacket DCOMExec|impacket-dcomexec|impacket-scripts|optional
+Impacket SecretsDump|impacket-secretsdump|impacket-scripts|optional
+evil-winrm|evil-winrm|evil-winrm|optional
+John|john|john|optional
+Hashcat|hashcat|hashcat|optional
+SecLists|seclists|seclists|optional
+RDP client|xfreerdp|freerdp-x11|optional
+rlwrap|rlwrap|rlwrap|optional
+socat|socat|socat|optional
+proxychains4|proxychains4|proxychains4|lab-only
+Pandoc|pandoc|pandoc|core
+PDF engine|pdflatex|texlive-latex-base|core
+7-Zip|7z|7zip|core
+Base64|base64|coreutils|core
+xxd|xxd|xxd|optional
+iconv|iconv|libc-bin|core
+ftp|ftp|ftp|optional
+OpenSSL client|openssl|openssl|optional
+NFS RPC info|rpcinfo|rpcbind|optional
+NFS exports|showmount|nfs-common|optional
+BloodHound Python collector|bloodhound-python|bloodhound.py|optional
+Impacket SMB client|impacket-smbclient|impacket-scripts|optional
+Impacket MSSQL client|impacket-mssqlclient|impacket-scripts|optional
+MySQL client|mysql|default-mysql-client|optional
+PostgreSQL client|psql|postgresql-client-common|optional
+MongoDB client|mongosh|mongodb-mongosh|optional
+Redis client|redis-cli|redis-tools|optional
+Hash identifier|hashid|hashid|optional
+File type detector|file|file|core
+SHA-256 utility|sha256sum|coreutils|core
+MD5 utility|md5sum|coreutils|core
+Date/time utility|date|coreutils|core
+System clock utility|timedatectl|systemd|core
+APT metadata|apt-cache|apt|core
+Installed package query|dpkg-query|dpkg|core
+SQLMap|sqlmap|sqlmap|lab-only
+Responder|responder|responder|lab-only
+CrackMapExec legacy|crackmapexec|crackmapexec|lab-only
+PowerShell|pwsh|REMOTE|remote
+PowerView|PowerView.ps1|LOCAL_COPY|optional
+Rubeus|Rubeus.exe|LOCAL_COPY|optional
+SharpHound|SharpHound.exe|LOCAL_COPY|optional
+PowerUp|PowerUp.ps1|LOCAL_COPY|optional
+Windows native|powershell.exe|REMOTE|remote
+WinPEAS|winPEASx64.exe|LOCAL_COPY|optional
+LinPEAS|linpeas.sh|LOCAL_COPY|optional
+pspy|pspy64|LOCAL_COPY|optional
+Git|git|git|core
+OpenSSH client|ssh|openssh-client|core
+LaTeX recommended support|pdflatex|texlive-latex-recommended|core
+LaTeX recommended fonts|pdflatex|texlive-fonts-recommended|core
+Latin Modern fonts|pdflatex|lmodern|core
+Husky recon Python module|python3|python3-nmap|optional
+Husky recon extra|netstat|net-tools|optional
+SNMP check utility|snmp-check|snmpcheck|optional

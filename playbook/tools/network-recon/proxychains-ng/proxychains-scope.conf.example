@@ -1,0 +1,9 @@
+# Copy to a private per-host file and set the SOCKS listener for the authorized route.
+strict_chain
+proxy_dns
+tcp_read_time_out 15000
+tcp_connect_time_out 8000
+
+[ProxyList]
+# Example local SOCKS5 endpoint; start and control this proxy yourself.
+socks5 127.0.0.1 1080

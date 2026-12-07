@@ -1,0 +1,21 @@
+from: gfm
+pdf-engine: pdflatex
+pdf-engine-opts:
+  - -interaction=nonstopmode
+  - -halt-on-error
+toc: true
+toc-depth: 2
+number-sections: true
+standalone: true
+metadata:
+  title: Penetration Test Report
+  subtitle: OSCP Practice Format
+  author: "[ASSESSOR]"
+  lang: en-US
+include-in-header:
+  - playbook/templates/report-style.tex
+resource-path:
+  - .
+  - playbook
+  - playbook/templates
+  - playbook/assets

@@ -1,0 +1,28 @@
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{xcolor}
+\definecolor{ReportNavy}{HTML}{17324D}
+\definecolor{ReportTeal}{HTML}{087E8B}
+\definecolor{ReportGray}{HTML}{52606D}
+\definecolor{ReportPale}{HTML}{F1F5F8}
+\usepackage[margin=0.78in,headheight=15pt]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ReportNavy}PENETRATION TEST REPORT}
+\fancyhead[R]{\small\color{ReportGray}\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\color{ReportGray}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-3.5ex \@plus -1ex \@minus -.2ex}{2.3ex \@plus .2ex}{\normalfont\Large\bfseries\color{ReportNavy}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-3.25ex\@plus -1ex \@minus -.2ex}{1.5ex \@plus .2ex}{\normalfont\large\bfseries\color{ReportTeal}}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}{-3.25ex\@plus -1ex \@minus -.2ex}{1.2ex \@plus .2ex}{\normalfont\normalsize\bfseries\color{ReportGray}}}
+\renewcommand{\maketitle}{\begin{titlepage}\centering\vspace*{1.5in}{\Huge\bfseries\color{ReportNavy}\@title\par}\vspace{0.6in}{\large\color{ReportGray}\@author\par}\vfill{\@date\par}\end{titlepage}}
+\makeatother
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\AtBeginDocument{\hypersetup{colorlinks=true,linkcolor=ReportNavy,urlcolor=ReportTeal,citecolor=ReportTeal}}

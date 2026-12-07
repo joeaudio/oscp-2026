@@ -1,0 +1,15 @@
+flowchart LR
+  S["S · Scope & readiness"] --> R["R · Recon"] --> E["E · Service enumeration"]
+  E --> V["V · Validate a lead"] --> A["A · Initial access"]
+  A --> L["L · Local enumeration"] --> P["P · Privilege or movement"]
+  P --> Q["Q · Proof"] --> D["D · Document and checkpoint"]
+  D -. "new evidence" .-> E
+  D -. "park and return" .-> R
+  classDef scope fill:#eef2f6,stroke:#344054,color:#101828,stroke-width:2px;
+  classDef recon fill:#d8f3f0,stroke:#087e8b,color:#102a2a,stroke-width:2px;
+  classDef enum fill:#e3effa,stroke:#2f6690,color:#102a43,stroke-width:2px;
+  classDef validate fill:#fff1d6,stroke:#b26a00,color:#402400,stroke-width:2px;
+  classDef access fill:#f0e9fb,stroke:#6941a5,color:#27144a,stroke-width:2px;
+  classDef privilege fill:#ffeadb,stroke:#b54708,color:#431c07,stroke-width:2px;
+  classDef proof fill:#e4f3e9,stroke:#24734d,color:#123222,stroke-width:2px;
+  class S scope; class R recon; class E enum; class V validate; class A access; class L enum; class P privilege; class Q proof; class D scope;

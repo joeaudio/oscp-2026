@@ -1,0 +1,3 @@
+timestamp,host,kind,path,description,related-note,status
+YYYY-MM-DDTHH:MM:SS+TZ,HOST-LABEL,scan,01-recon/scans/file.nmap,Initial scoped port scan,01-recon/notes.md,raw
+YYYY-MM-DDTHH:MM:SS+TZ,HOST-LABEL,screenshot,09-proof/screenshots/step.png,Required proof shown in interactive shell,09-proof/notes.md,review

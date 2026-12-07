@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+  <rect width="1000" height="360" fill="#f8fafc"/>
+  <rect x="20" y="20" width="960" height="320" rx="12" fill="#fff" stroke="#b42318" stroke-width="4" stroke-dasharray="12 8"/>
+  <text x="500" y="145" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="30" font-weight="700" fill="#b42318">PLACEHOLDER — NOT EVIDENCE</text>
+  <text x="500" y="198" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="20" fill="#344054">Replace with the unaltered screenshot required by OffSec.</text>
+  <text x="500" y="235" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="18" fill="#52606d">Show the proof value and target IP in one interactive-shell screenshot.</text>
+</svg>

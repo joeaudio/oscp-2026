@@ -1,0 +1,18 @@
+{
+  "duration_minutes": 1425,
+  "checkpoints": [
+    {"minute": 0, "target": "ALL", "label": "Confirm scope, schedule, proctor, and start logs"},
+    {"minute": 30, "target": "ALL", "label": "Readiness complete; first-pass recon running"},
+    {"minute": 75, "target": "ALL", "label": "Finish triage; choose evidence-backed first target"},
+    {"minute": 255, "target": "STANDALONE-1", "label": "Three-hour checkpoint: continue with evidence or park"},
+    {"minute": 435, "target": "STANDALONE-2", "label": "Three-hour checkpoint: continue with evidence or park"},
+    {"minute": 615, "target": "STANDALONE-3", "label": "Three-hour checkpoint: continue with evidence or park"},
+    {"minute": 735, "target": "AD-SET", "label": "AD two-hour checkpoint: record each confirmed transition"},
+    {"minute": 855, "target": "AD-SET", "label": "AD four-hour checkpoint: park or use flex based on evidence"},
+    {"minute": 945, "target": "ALL", "label": "Flex checkpoint: rest, re-evaluate objectives, choose one next lead"},
+    {"minute": 1185, "target": "ALL", "label": "Stop new exploitation; begin final proof/report block"},
+    {"minute": 1305, "target": "ALL", "label": "Final 2-hour proof, report, and control-panel review"},
+    {"minute": 1410, "target": "ALL", "label": "15 minutes remain: verify proof submissions and stop new work"},
+    {"minute": 1425, "target": "ALL", "label": "Scheduled exam duration reached"}
+  ]
+}

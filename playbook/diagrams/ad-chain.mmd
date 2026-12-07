@@ -1,0 +1,12 @@
+flowchart LR
+  C["S · Supplied access"] --> D["R · Identify domain and hosts"] --> H1["E · Host 1 evidence"]
+  H1 --> T1["V · Validate one transition"] --> H2["A · Host 2 access"]
+  H2 --> T2["V · Record next transition"] --> H3["P · Host 3 objective"] --> Q["Q · Proof and report"]
+  classDef scope fill:#eef2f6,stroke:#344054,color:#101828,stroke-width:2px;
+  classDef recon fill:#d8f3f0,stroke:#087e8b,color:#102a2a,stroke-width:2px;
+  classDef enum fill:#e3effa,stroke:#2f6690,color:#102a43,stroke-width:2px;
+  classDef validate fill:#fff1d6,stroke:#b26a00,color:#402400,stroke-width:2px;
+  classDef access fill:#f0e9fb,stroke:#6941a5,color:#27144a,stroke-width:2px;
+  classDef privilege fill:#ffeadb,stroke:#b54708,color:#431c07,stroke-width:2px;
+  classDef proof fill:#e4f3e9,stroke:#24734d,color:#123222,stroke-width:2px;
+  class C scope; class D recon; class H1 enum; class T1 validate; class H2 access; class T2 validate; class H3 privilege; class Q proof;
